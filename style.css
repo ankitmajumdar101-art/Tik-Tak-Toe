@@ -4,7 +4,7 @@
 }
 
 h1{
-    padding: 2rem;
+    padding: 1rem;
 }
 
 body{
@@ -13,7 +13,7 @@ body{
 }
 
 .container{
-    height: 70vh;
+    height: 65vh;
     justify-items: center;
     align-items: center;
 }
@@ -35,7 +35,12 @@ body{
     border: none;
     box-shadow: 0 0 1rem rgba(0, 0, 0, 1);
     font-size: 10vmin;
-    color: red;
+    color: #3C6E71;
+    background-color: #BEEE62;
+}
+
+.cc{ 
+    color: #F4743B;
 }
 
 #reset-btn{
@@ -45,4 +50,23 @@ body{
     color: #BEEE62;
     border-radius: 1rem;
     border: none;
+}
+
+#new-btn{
+    padding: 1rem;
+    font-size: 1.25rem;
+    background-color: #42555C;
+    color: #BEEE62;
+    border-radius: 1rem;
+    border: none;
+    margin: 1rem;
+}
+
+#msg{
+    color: #BEEE62;
+    font-size: 8vmin;
+}
+
+.hide{
+    display: none;
 }
