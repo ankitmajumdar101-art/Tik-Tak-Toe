@@ -26,11 +26,13 @@ const resetGame = () => {
 boxes.forEach( (box) => {
     box.addEventListener("click", () => {
         if(turnO) {
-            box.innerText = "O";      
+            box.innerText = "O";
+            box.classList.remove("cc");    
             turnO = false;
         }
         else{
             box.innerText = "X";
+            box.classList.add("cc");
             turnO = true;
         }
         box.disabled = true;
